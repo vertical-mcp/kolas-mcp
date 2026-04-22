@@ -1,0 +1,23 @@
+{
+  "name": "kolas-mcp",
+  "displayName": "KOLAS MCP (Korea)",
+  "description": "Korea KOLAS (Korean Laboratory Accreditation Scheme): search accredited calibration, testing, inspection, and reference-material-production laboratories. Data from knab.go.kr (live search) and data.go.kr (annual statistics).",
+  "version": "0.1.0",
+  "author": "Yongbum Kim",
+  "license": "MIT",
+  "homepage": "https://github.com/vertical-mcp/kolas-mcp",
+  "repository": "https://github.com/vertical-mcp/kolas-mcp",
+  "runtime": "node",
+  "entrypoint": "dist/index.js",
+  "install": {
+    "npm": "@vertical-mcp/kolas-mcp"
+  },
+  "env": {
+    "KOLAS_SERVICE_KEY": {
+      "required": false,
+      "description": "data.go.kr ServiceKey for annual statistics endpoint (dataset 15054300). Optional — lab search tools work without a key. Register free at https://data.go.kr."
+    }
+  },
+  "categories": ["government", "korea", "science", "quality", "research"],
+  "tags": ["kolas", "korea", "accreditation", "calibration", "testing", "iso-17025", "iso-17034", "kats", "metrology", "laboratory"]
+}
